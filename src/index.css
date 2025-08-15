@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+/* @tailwindcss forms */
+@tailwind utilities;
+
+html {
+    scroll-behavior: smooth;
+}
